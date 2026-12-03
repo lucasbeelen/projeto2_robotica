@@ -1,0 +1,25 @@
+== 1. Jacobiana geométrica (base, [v; w]) — 21 configurações
+  máx |J - J_diferenças_finitas| = 2.18e-10
+  máx |J - J_MuJoCo (mj_jacSite)| = 2.44e-15
+
+== 2. Singularidades (2000 configurações aleatórias por família)
+  A — Braço esticado (fronteira): q4 = q4* = -0.4670 rad  e  q5 = 0  (se ainda q6 = 2,957: TCP no alcance máximo, J_v também singular)
+      σmin máx na família = 4.1e-16
+      exemplo q = [-1.2    1.     0.    -0.467  0.     2.957  0.   ]  σ = [2.037 1.722 1.369 0.433 0.17  0.   ]
+      direção perdida u_min = [v: [ 0.344 -0.886  0.31 ] | w: [-0. -0.  0.]]
+      direção ombro→punho = [ 0.344 -0.886  0.31 ]  (|ombro-punho| = 0.7194 m = máximo possível)
+  B — Ombro no plano do braço (interna): q2 = 0,  q3 = ±π/2  e  q5 = 0
+      σmin máx na família = 4.7e-16
+      exemplo q = [ 0.     0.     1.571 -1.6    0.     1.6    0.   ]  σ = [1.857 1.491 1.414 0.498 0.27  0.   ]
+      direção perdida u_min = [v: [0.    0.96  0.177] | w: [-0.218  0.    -0.   ]]
+  C — Ombro e cotovelo em zero (interna, fora dos limites): q2 = 0  e  q4 = 0   (q4 = 0 > q4_max = -0,0698)
+      σmin máx na família = 3.7e-16
+
+== 3. Mapas de manipulabilidade
+  mapa (q4,q5): mínimos em A e em A' (q5 = ±π/2, q4 ≈ -0,428)
+  mapa (q4,q5): w mín = 5.59e-05 em q4=-0.429, q5=-1.585  (previsto A: q4=-0.467, q5=0)
+
+== 4. Elipsoides de manipulabilidade (velocidade linear)
+  bem condicionada (home)      w=0.0898 κ=   12.7 σmin=0.1466 | linear: w=0.1834 κ=2.6
+  intermediária                w=0.0293 κ=   22.4 σmin=0.0900 | linear: w=0.1289 κ=9.7
+  perto da singularidade (alcance máx.) w=0.0016 κ=  280.2 σmin=0.0073 | linear: w=0.0071 κ=123.6

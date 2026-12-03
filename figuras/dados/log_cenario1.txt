@@ -1,0 +1,11 @@
+--- Cenário 1
+  duração                        : 6.50 s
+  erro de posição  máx / final   : 0.29 / 0.00 mm   (RMS 0.10 mm)
+  erro de orientação máx         : 0.045°
+  erro de velocidade ‖v‖ máx     : 2.0 mm/s
+  |q̇| medido / limite (máx)      : 0.08
+  |q̇| CRU pedido pela lei (máx)  : 0.21 rad/s
+  menor folga até limite de pos. : 0.640 rad
+  w mín / σmin mín               : 0.0655 / 1.99e-01
+  passos com escalonamento de q̇  : 0.0 %  (fator mín 1.000)
+  passos com freio de limite pos.: 0.0 %

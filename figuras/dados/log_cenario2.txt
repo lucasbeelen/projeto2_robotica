@@ -1,0 +1,22 @@
+--- Cenário 2 — pseudo-inversa pura
+  duração                        : 8.54 s
+  erro de posição  máx / final   : 119.35 / 0.00 mm   (RMS 32.69 mm)
+  erro de orientação máx         : 17.549°
+  erro de velocidade ‖v‖ máx     : 1251.0 mm/s
+  |q̇| medido / limite (máx)      : 1.07
+  |q̇| CRU pedido pela lei (máx)  : 10291.12 rad/s
+  menor folga até limite de pos. : 0.038 rad
+  w mín / σmin mín               : 0.0000 / 1.25e-06
+  passos com escalonamento de q̇  : 11.8 %  (fator mín 0.080)
+  passos com freio de limite pos.: 10.8 %
+--- Cenário 2 — DLS (λ variável, ε = λmax = 0,04)
+  duração                        : 8.54 s
+  erro de posição  máx / final   : 32.94 / 0.00 mm   (RMS 7.42 mm)
+  erro de orientação máx         : 0.316°
+  erro de velocidade ‖v‖ máx     : 152.2 mm/s
+  |q̇| medido / limite (máx)      : 1.00
+  |q̇| CRU pedido pela lei (máx)  : 6.76 rad/s
+  menor folga até limite de pos. : 0.038 rad
+  w mín / σmin mín               : 0.0000 / 2.52e-05
+  passos com escalonamento de q̇  : 2.8 %  (fator mín 0.322)
+  passos com freio de limite pos.: 0.0 %

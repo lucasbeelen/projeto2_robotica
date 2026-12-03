@@ -1,0 +1,10 @@
+239 singularidades encontradas dentro dos limites
+  A                  21
+  D (q5 = ±π/2)      79
+  E (q2 = 0)         139
+
+5 mm na direção perdida: quantos dos 10 casos alcançam os dois lados / só um lado
+  A                  dois lados  2   só um lado  8
+  A, mão alinhada    dois lados  0   só um lado 10
+  B                  dois lados 10   só um lado  0
+  C                  dois lados 10   só um lado  0

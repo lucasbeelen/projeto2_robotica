@@ -1,0 +1,22 @@
+== Ida e volta (N=200, chute = HOME) em 15.7 s
+  taxa de sucesso          : 100.0 %
+  erro máx (sucessos)      : 9.96e-04 mm, 5.68e-04°
+  iterações (tentativa que convergiu) média / máx: 33.7 / 258
+  iterações totais (incl. tentativas falhas) média: 257.2
+  convergiu já a partir do HOME: 154 de 200; precisou reiniciar de chute aleatório: 46 (máx. 15 reinícios)
+  soluções dentro dos limites: 100 %
+  q* igual ao q original (dist<1e-3): 0 de 200 (redundância: em geral a IK acha OUTRA solução para a mesma pose)
+
+== Poses inalcançáveis
+  [posição a 1,27 m do ombro] -> FALHA ACUSADA: inalcançável: posição a 1.265 m do ombro, alcance máximo 1.018 m
+  [TCP dentro da própria base (0, 0, 0,05), apontando para cima] -> FALHA ACUSADA: não convergiu após 11 tentativas; melhor erro 9.83 mm / 2.64° (pose provavelmente fora do espaço de trabalho com essa orientação ou bloqueada por limite de junta)
+  com levantar=True a mesma pose lança IKInalcancavel: posição a 1.265 m do ombro, alcance máximo 1.018 m
+
+== Limites de junta: poses geradas com uma junta ALÉM do limite
+  60 poses: 52 resolvidas com OUTRA postura dentro dos limites, 8 acusadas como falha, 0 devolveram q fora dos limites
+
+== Múltiplas soluções para pegar a peça em [0.7 0.  0.2] (garra a 45°): 25 soluções distintas encontradas (mostrando até 4)
+  sol 1: q=[-0.13  0.51  0.27 -2.04  0.74  3.4   0.05]  erro no MuJoCo=2.55e-04 mm  w=0.0271  cotovelo p/ cima  <- escolhida (mais próxima de q_atual=HOME)
+  sol 2: q=[-0.03  0.49  0.06 -2.11  0.16  3.39  0.63]  erro no MuJoCo=3.32e-07 mm  w=0.0349  cotovelo p/ cima
+  sol 3: q=[ 0.66  0.61 -0.6  -1.87  1.8   3.01 -0.67]  erro no MuJoCo=1.66e-07 mm  w=0.0312  cotovelo p/ cima
+  sol 4: q=[-0.54  0.72  0.86 -1.82  1.36  3.63 -0.84]  erro no MuJoCo=4.79e-09 mm  w=0.0208  cotovelo p/ cima

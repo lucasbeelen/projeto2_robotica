@@ -1,0 +1,11 @@
+1. POSE ESPELHADA NA CINEMÁTICA INVERSA
+   erro angular que a IK enxergava: 0.000   -> por isso, ANTES, respondia sucesso = True
+   DEPOIS: sucesso = False  (pose inválida: a parte 3x3 é um espelho (det = -1), nenhum robô alcança)
+
+2. GANHO MÁXIMO DA DLS
+   ANTES (conta de λ fixo)  : 12.5
+   DEPOIS (λ variável usado): 25.0, em σ = 0.040
+
+3. TERMO DE LIMITES NO CENÁRIO 3
+   ANTES  (com o termo): erro máximo 5.00 mm, freando no limite 3.8 % do tempo
+   DEPOIS (sem o termo): erro máximo 0.46 mm, freando no limite 0.0 % do tempo

@@ -1,0 +1,26 @@
+--- Cenário 3 — sem espaço nulo
+  duração                        : 23.42 s
+  erro de posição  máx / final   : 52.18 / 0.00 mm   (RMS 12.00 mm)
+  erro de orientação máx         : 7.746°
+  erro de velocidade ‖v‖ máx     : 77.3 mm/s
+  |q̇| medido / limite (máx)      : 0.48
+  |q̇| CRU pedido pela lei (máx)  : 1.29 rad/s
+  menor folga até limite de pos. : 0.000 rad
+  w mín / σmin mín               : 0.0157 / 8.96e-02
+  passos com escalonamento de q̇  : 0.0 %  (fator mín 1.000)
+  passos com freio de limite pos.: 10.2 %
+  amostras com contato braço×cena: 0 de 469
+--- Cenário 3 — com espaço nulo maximizando w
+  duração                        : 23.42 s
+  erro de posição  máx / final   : 0.46 / 0.00 mm   (RMS 0.17 mm)
+  erro de orientação máx         : 0.209°
+  erro de velocidade ‖v‖ máx     : 2.5 mm/s
+  |q̇| medido / limite (máx)      : 0.45
+  |q̇| CRU pedido pela lei (máx)  : 1.20 rad/s
+  menor folga até limite de pos. : 0.051 rad
+  w mín / σmin mín               : 0.0298 / 1.32e-01
+  passos com escalonamento de q̇  : 0.0 %  (fator mín 1.000)
+  passos com freio de limite pos.: 0.0 %
+  amostras com contato braço×cena: 0 de 469
+  w médio sem_nulo: 0.0588   w mínimo: 0.0157
+  w médio com_nulo: 0.0725   w mínimo: 0.0298

@@ -1,0 +1,4 @@
+familia,nome,condicao,sigma_min_max
+A,Braço esticado (fronteira),"q4 = q4* = -0.4670 rad  e  q5 = 0  (se ainda q6 = 2,957: TCP no alcance máximo, J_v também singular)",4.1214640312082984e-16
+B,Ombro no plano do braço (interna),"q2 = 0,  q3 = ±π/2  e  q5 = 0",4.659054391859313e-16
+C,"Ombro e cotovelo em zero (interna, fora dos limites)","q2 = 0  e  q4 = 0   (q4 = 0 > q4_max = -0,0698)",3.717806497034805e-16
